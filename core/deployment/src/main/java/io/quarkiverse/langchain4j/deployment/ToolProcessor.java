@@ -115,6 +115,8 @@ public class ToolProcessor {
     private static final DotName TOOL = DotName.createSimple(Tool.class);
 
     private static final DotName TOOL_MEMORY_ID = DotName.createSimple(ToolMemoryId.class);
+    // Jackson 3 moved databind and core to tools.jackson.* but kept the annotations in
+    // com.fasterxml.jackson.annotation, so these DotNames cover both Jackson 2 and Jackson 3 users.
     private static final DotName JSON_IGNORE = DotName.createSimple(JsonIgnore.class);
     private static final DotName JSON_PROPERTY = DotName.createSimple(JsonProperty.class);
     private static final DotName INVOCATION_PARAMETERS = DotName.createSimple(InvocationParameters.class);
