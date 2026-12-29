@@ -151,8 +151,7 @@ public class OllamaStreamingRequestParametersTest {
                 {
                     "temperature": 0.8,
                     "top_k": 40,
-                    "top_p": 0.9,
-                    "stop": [ ]
+                    "top_p": 0.9
                 }
                 """));
     }
